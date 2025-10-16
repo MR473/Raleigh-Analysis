@@ -1,0 +1,36 @@
+District,Rank,Crime_Type,Count,Percentage
+Northeast,1,Miscellaneous/All Other Non-Offenses,12257,11.94
+Northeast,2,Larceny/Shoplifting,8742,8.52
+Northeast,3,Assault/Simple,8471,8.25
+Northeast,4,Larceny/Theft from Motor Vehicle,5299,5.16
+Northeast,5,All Other/Damage to Property (minor),5158,5.02
+North,1,Miscellaneous/All Other Non-Offenses,16565,14.88
+North,2,Assault/Simple,8381,7.53
+North,3,Larceny/Theft from Motor Vehicle,6747,6.06
+North,4,Larceny/All Other,5746,5.16
+North,5,All Other/Damage to Property (minor),5610,5.04
+Southwest,1,Miscellaneous/All Other Non-Offenses,12384,14.18
+Southwest,2,Assault/Simple,7049,8.07
+Southwest,3,Larceny/Theft from Motor Vehicle,6543,7.49
+Southwest,4,All Other/Damage to Property (minor),5370,6.15
+Southwest,5,Larceny/All Other,4719,5.4
+Southeast,1,Miscellaneous/All Other Non-Offenses,17486,13.41
+Southeast,2,Assault/Simple,12219,9.37
+Southeast,3,All Other/Damage to Property (minor),7662,5.88
+Southeast,4,Drug Violation/Misdemeanor,6936,5.32
+Southeast,5,Larceny/All Other,5441,4.17
+Northwest,1,Miscellaneous/All Other Non-Offenses,9940,13.89
+Northwest,2,Larceny/Shoplifting,5868,8.2
+Northwest,3,Larceny/Theft from Motor Vehicle,5273,7.37
+Northwest,4,Assault/Simple,5128,7.17
+Northwest,5,Larceny/All Other,3589,5.02
+Downtown,1,Miscellaneous/All Other Non-Offenses,9290,11.33
+Downtown,2,Assault/Simple,6755,8.24
+Downtown,3,Drug Violation/Misdemeanor,6301,7.68
+Downtown,4,Drug Equipment/Paraphernalia,5235,6.38
+Downtown,5,All Other/Damage to Property (minor),3884,4.74
+UNK,1,Traffic/DWI (Driving While Impaired),88,17.64
+UNK,2,Drug Violation/Felony,51,10.22
+UNK,3,Miscellaneous/All Other Non-Offenses,39,7.82
+UNK,4,Drug Violation/Misdemeanor,36,7.21
+UNK,5,Drug Equipment/Paraphernalia,35,7.01
