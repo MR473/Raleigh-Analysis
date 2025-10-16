@@ -1,0 +1,7 @@
+Metric,Value,Interpretation
+Total Crime Records,"585,728",Dataset size
+Number of Districts,7,Geographic coverage
+Unique Crime Types,129,Crime diversity
+Years Covered,2014-2025,Temporal coverage
+Annual Trend,+684.6 crimes/year,Long-term direction
+District-Crime Association,0.124,Strength of relationship
